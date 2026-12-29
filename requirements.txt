@@ -1,0 +1,13 @@
+# 检索与存储
+chromadb>=0.5
+numpy>=1.26
+
+# MCP 服务
+mcp>=1.0
+
+# 文档解析
+pypdf>=4.0
+python-docx>=1.1
+python-pptx>=0.6.23
+openpyxl>=3.1
+beautifulsoup4>=4.12
